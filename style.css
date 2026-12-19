@@ -1,0 +1,158 @@
+body 
+{ 
+    margin: 0; 
+    padding: 0; 
+    background-color: rgb(0, 0, 0); 
+    color: aqua; 
+    align-items: center; 
+    
+} 
+/* --------------HEADER ----------------*/ 
+ 
+header{ 
+    background-color: azure; 
+    color: rgb(255, 0, 140); 
+    padding: 22px 20px; 
+    text-align: center; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+} 
+.top header 
+{ 
+    display: flex; 
+    align-items: center; 
+    gap: 20px; 
+    margin-bottom: 20px; 
+} 
+ 
+.logo 
+{ 
+    height: 50px; 
+    width: auto; 
+    border-radius: 50%; 
+} 
+.top header h1 
+{ 
+font-size: 28px; 
+letter-spacing: 8px; 
+margin: 0; 
+ 
+} 
+ 
+ 
+/*--------------NAVIGATION -----------*/ 
+ 
+nav 
+{ 
+font-size: 16px; 
+} 
+nav a{ 
+    color: rgb(21, 179, 60); 
+    text-decoration: none; 
+    margin: 0px; 
+} 
+nav a:hover{ 
+    color: chocolate; 
+    text-decoration: underline; 
+ 
+} 
+nav a:not(:last-child)::after{ 
+    content: "|"; 
+    margin-left: 10px; 
+    color: coral; 
+} 
+ 
+/*---------------- CONTENT ------------*/ 
+.content-section{ 
+    max-width: 800px; 
+    width: 100%; 
+    margin: 30px; 
+    background-color: darkslategray; 
+    padding: 25px; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 15 px xrgba(41,117,51,0.2); 
+    box-sizing: border-box; 
+} 
+ 
+/*------------- HEADINGS ---------------*/ 
+h2 
+{ 
+    text-align: center; 
+    color: black; 
+} 
+ 
+p 
+{ 
+    text-align: center; 
+    font-size: 18px; 
+    font-weight: bold; 
+    color: maroon; 
+} 
+ 
+ 
+/*------------- GALLARY -----------*/ 
+ 
+.Gallary 
+{ 
+    display: flex; 
+    justify-content: center; 
+    gap: 20px; 
+    margin-top: 20px; 
+    padding: 10px; 
+} 
+.Gallary img { 
+    width: 240px; 
+    height: 160px; 
+    object-fit: cover; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 10px grey; 
+    transition: 0.3s; 
+} 
+ 
+.Gallary img:hover{ 
+    transform: scale(1.05); 
+    box-shadow: 0 6px 15px hwb(hue white black); 
+ 
+} 
+ 
+/*------------- FOOTER -----------*/ 
+footer 
+{ 
+    background-color: wheat; 
+    color: crimson; 
+    text-align: center; 
+    padding: 12px 20px; 
+ 
+} 
+footer p{ 
+    margin 0; 
+    font-size: 14px; 
+    color: chocolate; 
+} 
+ footer h2 
+ { 
+   color: aqua; 
+   margin: 8PX 5PX; 
+   font-size: 18px; 
+ 
+ } 
+ /*---------------- SOCIAL ICONS -----------*/ 
+  .sicons a{ 
+    margin: 0 10px; 
+    color: crimson; 
+    text-decoration: none; 
+    font-size: 1.2rem; 
+ 
+  } 
+ 
+  .sicons a:hover{ 
+    color: darkorange; 
+  } 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
